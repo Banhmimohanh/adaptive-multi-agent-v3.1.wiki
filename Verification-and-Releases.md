@@ -5,7 +5,7 @@ Bài viết này mô tả quy trình kiểm chứng, thông tin bản phát hàn
 ## Thông tin bản phát hành v3.1
 
 - **Tên gói**: `adaptive-multi-agent-v3.1.zip` (hiện tại, ~22,987 bytes, 19 file)
-- **Gói phiên bản trước**: `adaptive-multi-agent-v3.zip`, đính kèm để tham khảo.
+- **Gói phiên bản trước**: `adaptive-multi-agent-v3.zip`, đính kèm để tham khảo ([Release v3.0](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.0)).
 - **GitHub Releases v3.1**: [https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.1](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.1)
 - **GHCR (OCI)**: `oras pull ghcr.io/banhmimohanh/adaptive-multi-agent-v3.1:v3.1`
 - **Website tài liệu**: [Adaptive Multi-Agent V3.1](https://banhmimohanh.github.io/adaptive-multi-agent-v3.1/).
@@ -56,20 +56,20 @@ Workflow [Validate package](https://github.com/Banhmimohanh/adaptive-multi-agent
 - Test scorer adaptive reasoning effort
 - Đảm bảo nội dung source khớp với ZIP phân phối
 
-CI đã thành công tại [commit `7f41022`](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/commit/7f41022), bao gồm [kiểm chứng bộ tính điểm Node](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/actions/runs/49767738024).
+CI đã thành công tại [commit `7f41022`](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/commit/7f41022) (bao gồm [kiểm chứng bộ tính điểm Node](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/actions/runs/49767738024)) và tại [commit `3c8e609`](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/actions/runs/49770278348) sau khi hợp nhất runtime preview (PR #2). Bộ kiểm thử cục bộ gồm 8 bài kiểm tra trình cài đặt và 6 bài kiểm tra runtime; lần chạy xác minh cho kết quả 14/14 bài đạt.
 
 ## Bản đồ cập nhật
 
 | Thành phần | Mô tả |
 |---|---|
 | `adaptive-multi-agent-v3.1.zip` | Gói cài đặt chính cho V3.1 (chứa 35 module + adaptive_reasoning) |
-| `adaptive-multi-agent-v3.zip` | Tệp đính kèm của phiên bản trước |
+| `adaptive-multi-agent-v3.zip` | Gói V3.0, xem [Release v3.0](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.0) |
 | GHCR `v3.1` | Phân phối OCI versioned cho `oras pull` |
 | GitHub Wiki | [Trang chính](Home) |
 | Docs site | [https://banhmimohanh.github.io/adaptive-multi-agent-v3.1/](https://banhmimohanh.github.io/adaptive-multi-agent-v3.1/) |
 
 ## Kế hoạch phát hành
 
-- **Phiên bản chính**: v3.1 (đang sử dụng, đã kiểm chứng 8 test installer, CI green)
+- **Phiên bản chính**: v3.1 (đang sử dụng, đã kiểm chứng 8 test installer, CI green); bản V3.0 được giữ tại [release v3.0](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.0).
 - **Hướng tiếp theo**: Xem [roadmap](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/blob/main/ROADMAP.md) để biết kế hoạch mở rộng ví dụ và kiểm thử.
 - **Plugin V2**: Tùy chọn, thêm công cụ `adaptive_reasoning_effort`, test scorer vượt qua.

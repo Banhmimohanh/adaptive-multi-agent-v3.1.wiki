@@ -46,7 +46,7 @@ Nếu OpenCode không nhận thấy skill, kiểm tra đúng đường dẫn, tr
 
 ## Phân phối
 
-- **GitHub Releases v3.1**: [https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.1](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.1) — chứa tệp `adaptive-multi-agent-v3.1.zip` (hiện tại) và `adaptive-multi-agent-v3.zip` (legacy).
+- **GitHub Releases v3.1**: [https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.1](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.1) — chứa tệp `adaptive-multi-agent-v3.1.zip` (hiện tại); gói `adaptive-multi-agent-v3.zip` cũng có trong [Release v3.0](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1/releases/tag/v3.0).
 
 - **GHCR (OCI)**: `oras pull ghcr.io/banhmimohanh/adaptive-multi-agent-v3.1:v3.1`
 
